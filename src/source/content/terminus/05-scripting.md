@@ -29,7 +29,7 @@ If so, consider how you can turn the task into a script.
 
 ## Authentication
 
-Terminus must be authenticated before you can execute most commands. You must authenticate Terminus with a [machine token](/terminus/install#machine-token) that has the correct permissions before running a script.
+Terminus must be authenticated before you can execute most commands. You must authenticate Terminus with a [machine token](/terminus/install#login-via-machine-token-required) that has the correct permissions before running a script.
 
 ### Authenticate Terminus for Continuous Integration
 
@@ -70,7 +70,7 @@ Terminus can generate variables for scripting. In the example below, `terminus m
 PANTHEON_MULTIDEV_LIST="$(terminus multidev:list -n ${TERMINUS_SITE} --format=list --field=Name)"
 ```
 
-This example assumes the variable `TERMINUS_SITE` is already set. You can iterate through `$PANTHEON_MULTIDEV_LIST` using a `while read` loop to perform tasks on each Multidev environment.
+This example assumes the variable `TERMINUS_SITE` is already set. Unlike the `ORG_UUID` and `PANTHEON_ORG` variables in the examples below, `TERMINUS_SITE` is a Terminus-recognized environment variable, so you can export it once (in your shell profile or CI environment) instead of setting it within each script. You can iterate through `$PANTHEON_MULTIDEV_LIST` using a `while read` loop to perform tasks on each Multidev environment.
 
 ## Interactive Prompts
 

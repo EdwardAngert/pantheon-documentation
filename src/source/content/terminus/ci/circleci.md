@@ -41,8 +41,7 @@ You can use the example script in this section for a full start-to-finish Termin
 
 Before you use this script:
 
-- Replace `TOKEN` in the script below with the machine token provided by Terminus.
-- Add the machine token provided by Terminus to your environment variables in the CircleCI project settings.
+- Add a `TERMINUS_TOKEN` environment variable in your CircleCI project settings, set to the machine token provided by Terminus.
 
 </Alert>
 

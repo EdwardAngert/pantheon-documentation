@@ -22,7 +22,7 @@ Terminus is a command line interface that provides advanced interaction with Pan
 
 ## Terminus Features
 
-Terminus is a powerful tool that allows you to:
+Terminus allows you to:
 
 - Create a new site
 - Create and delete Multidev environments
