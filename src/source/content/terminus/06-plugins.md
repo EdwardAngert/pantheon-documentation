@@ -47,5 +47,7 @@ terminus self:plugin:uninstall pantheon-systems/terminus-plugin-example
 
 ## More Resources
 
+- [Plugin Directory](/terminus/directory)
+- [Create Terminus Plugins](/terminus/create)
 - [WordPress Plugins and Themes with Known Issues](/wordpress-known-issues)
 - [Drupal Modules with Known Issues](/modules-known-issues)

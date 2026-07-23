@@ -21,6 +21,8 @@ Each major and minor version of Terminus is fully supported for one year from th
 
 After this period, the version will reach End Of Life (**EOL**), and will no longer be supported. We recommend you update Terminus far in advance of the EOL schedule, so that regressions in new versions can be reported and patched in time.
 
+## Version Support
+
 | Version          | Release Date       | EOL Date           |
 |------------------|--------------------|--------------------|
 | 4.3.2            | June 23, 2026      |                    |

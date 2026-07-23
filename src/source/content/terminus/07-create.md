@@ -91,7 +91,7 @@ Some of the following instructions may break your plugin temporarily. We recomme
 
   ```json
   {
-    "name": "pantheon-systems\terminus-hello-world"
+    "name": "pantheon-systems/terminus-hello-world"
   }
   ```
 
@@ -113,11 +113,11 @@ Some of the following instructions may break your plugin temporarily. We recomme
     "description": "An Hello, World Terminus command",
     "type": "terminus-plugin",
     "autoload": {
-      "psr-4": { "Pantheon\\TerminusHello\\": "src" }
+      "psr-4": { "Pantheon\\TerminusHelloWorld\\": "src" }
     },
     "extra": {
       "terminus": {
-        "compatible-version": "^3"
+        "compatible-version": "^4"
       }
     }
   }
@@ -161,16 +161,16 @@ The instructions in this section demonstrate how to set up simple functional tes
         "description": "A Hello, World Terminus command",
         "type": "terminus-plugin",
         "autoload": {
-            "psr-4": { "Pantheon\\TerminusHello\\": "src" }
+            "psr-4": { "Pantheon\\TerminusHelloWorld\\": "src" }
         },
         "require": {
             "organization/project-name": "^1"
         },
         "extra": {
             "terminus": {
-                "compatible-version": "^1.1"
+                "compatible-version": "^4"
             }
-        }
+        },
         "require-dev": {
             "squizlabs/php_codesniffer": "^2.7"
         },
@@ -208,7 +208,7 @@ The instructions in this section demonstrate how to set up simple functional tes
 
 1. Add the following lines to the `.gitignore`file. This is **strongly** recommended because of the additional files created by these tests.
 
-    ```bash{promptUser: user}
+    ```text
       vendor
       bats
       bin
@@ -218,7 +218,7 @@ The instructions in this section demonstrate how to set up simple functional tes
 
 1.  Define your Bats tests. Create a folder named `tests`, and create a file named `confirm-install.bats`. Place the content below in your Bats test file:
 
-    ``````bash{promptUser: user}
+    ```bash{promptUser: user}
     #!/usr/bin/env bats
 
     #
@@ -262,7 +262,7 @@ You can [configure your project tests to run automatically on Circle CI](https:/
      timezone:
        America/Chicago
      php:
-       version: 7.0.11
+       version: 8.1
      environment:
        PATH: $PATH:~/.composer/vendor/bin:~/.config/composer/vendor/bin:$HOME/bin
 
@@ -273,7 +273,7 @@ You can [configure your project tests to run automatically on Circle CI](https:/
        - composer install --prefer-dist -n
        - composer install-bats
        - composer global require -n "consolidation/cgr"
-       - cgr "pantheon-systems/terminus:^1.1"
+       - cgr "pantheon-systems/terminus:^4"
      post:
        - terminus auth:login --machine-token=$TERMINUS_TOKEN
    test:

@@ -84,7 +84,7 @@ The example above is equivalent to `terminus env:info mysite.dev`.
 
 Pantheon supports [Drush (Drupal)](https://drushcommands.com/) and [WP-CLI (WordPress)](https://developer.wordpress.org/cli/commands/) commands remotely against a target site environment through Terminus. This is often faster and easier than leveraging such tools via local installations.
 
-1. Use the [basic command structure described above](#command-structure).
+1. Use the [basic command structure described above](#basic-format).
 
   The commands to invoke Drush and WP-CLI are:
    - `remote:drush`
@@ -431,7 +431,7 @@ Every site has an assigned upstream to deliver [one-click updates](/core-updates
 
   </Alert>
 
-1. Apply updates to the site to bring in the new codebase after setting the upstream. Refer to the [example usage above](#applying-updates) for information on how to apply updates.
+1. Apply updates to the site to bring in the new codebase after setting the upstream. Refer to the [example usage above](#apply-updates) for information on how to apply updates.
 
 ## Troubleshoot Upstreams
 

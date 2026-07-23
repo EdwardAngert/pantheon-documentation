@@ -18,7 +18,7 @@ integration: [--]
 reviewed: "2023-06-08"
 ---
 
-This section provides information on how to to authenticate Terminus in a Bitbucket CI pipeline without receiving errors and avoiding authentication rate limits.
+This section provides information on how to authenticate Terminus in a Bitbucket CI pipeline without receiving errors and avoiding authentication rate limits.
 
 ## Caching Authentication for Bitbucket Pipelines
 

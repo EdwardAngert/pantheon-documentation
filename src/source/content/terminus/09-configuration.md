@@ -47,7 +47,7 @@ command:
 
 The example above does three things:
 
-- Terminus warns you when running commands in an environment set to Git mode, unaware if the command affects the codebase or not.
+- By default, Terminus warns you when running commands in an environment set to Git mode, unaware if the command affects the codebase or not. Set `hide_git_mode_warning: 1` to disable that warning.
 
 - The `terminus auth:login` command automatically provides the correct email address when it runs. This is useful if you find yourself logging in to multiple accounts frequently, and want to use your regular account by default.
 
@@ -55,7 +55,7 @@ The example above does three things:
   [warning] This environment is in read-only Git mode. If you want to make changes to the codebase of this site (e.g. updating modules or plugins), you will need to toggle into read/write SFTP mode first.
   ```
 
-  Defining `TERMINUS_HIDE_GIT_MODE_WARNING` disables that message, which is useful for those using Terminus for frequent changes to files, not code. <Popover content="Refer to <a href='/pantheon-workflow'>Use the Pantheon WebOps Workflow</a> for more information on Code versus Content."/>
+  Set the environment variable `TERMINUS_HIDE_GIT_MODE_WARNING` for the same effect as `hide_git_mode_warning: 1` in `config.yml` — Terminus maps any `TERMINUS_<KEY>` environment variable to the matching `config.yml` key automatically, so the two are interchangeable. This is useful for those using Terminus for frequent changes to files, not code. <Popover content="Refer to <a href='/pantheon-workflow'>Use the Pantheon WebOps Workflow</a> for more information on Code versus Content."/>
 
 - The Terminus Plugin [Pancakes](https://github.com/terminus-plugin-project/terminus-pancakes-plugin) lets you open your Pantheon site database with a SQL GUI client. Rather than define the app every time. This configuration always uses [Sequel Ace](https://sequel-ace.com/) unless otherwise specified.
 

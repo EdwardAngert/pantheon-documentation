@@ -17,7 +17,7 @@ product: [terminus]
 integration: [--]
 ---
 
-This section provides information about Terminus 3.0. Terminus 3.0 is the most recent major version of Terminus and is recommended in place of Terminus 2.0.
+This section provides information about Terminus 3.0, which was recommended in place of Terminus 2.0. Terminus 3.0 is no longer the most recent major version — see the [Terminus 4.0 Migration Guide](/terminus/terminus-4-0) if you're upgrading from Terminus 2.x or earlier.
 
 <Alert title="Note" type="info" >
 
